@@ -2,12 +2,18 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:0B1020,50:123B65,100:00B8D9&text=Khurram%20Naveed&fontColor=FFFFFF&fontSize=48&fontAlignY=38&desc=Data%20Analyst%20%7C%20SQL%20Server%20%7C%20Power%20BI%20%7C%20Excel&descAlignY=60&descSize=18&animation=fadeIn" width="100%" alt="Khurram Naveed — Data Analyst" />
 
-### Turning business questions into clear, actionable analysis
+# Khurram Naveed · Data Analyst
 
 [![Portfolio](https://img.shields.io/badge/Explore-Portfolio-00B8D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/khurraminsights/Portfolio-)
 [![LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khurram-naveed-0083851aa/)
 
 </div>
+
+## Featured case study
+
+[**Charcoal · Why did one store show 152 stockouts?**](https://github.com/khurraminsights/charcoal-retail-sales-inventory-analytics)
+
+In a simulated retail model, a DAX measure dropped the store filter. I corrected the calculation and tested it against the network total. Store S001 showed **15** stockouts while the network stayed at **152**. The case study includes the SQL, report and validation steps.
 
 ## About me
 
@@ -58,4 +64,3 @@ See [all repositories](https://github.com/khurraminsights?tab=repositories) or v
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=95&color=0:0B1020,50:123B65,100:00B8D9" width="100%" alt="Decorative footer" />
 </div>
-

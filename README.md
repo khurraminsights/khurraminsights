@@ -4,24 +4,40 @@
 
 # Khurram Naveed · Data Analyst
 
-[![Portfolio](https://img.shields.io/badge/Explore-Portfolio-00B8D9?style=for-the-badge&logo=github&logoColor=white)](https://github.com/khurraminsights/Portfolio-)
+[![Portfolio](https://img.shields.io/badge/Explore-Portfolio-00B8D9?style=for-the-badge&logo=github&logoColor=white)](https://khurraminsights.github.io/Portfolio-/)
 [![LinkedIn](https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khurram-naveed-0083851aa/)
 
 </div>
 
-## Featured case study
+## Data Analyst | Reporting & Business Intelligence
 
-[**Charcoal · Why did one store show 152 stockouts?**](https://github.com/khurraminsights/charcoal-retail-sales-inventory-analytics)
+I bring **2+ years of operational reporting experience** as Reporting Analyst at Al-Shahab Cattle Feed Mills, Arifwala (January 2024 – March 2026), preparing management reports in Excel, validating records and investigating discrepancies. My independent projects extend that foundation into SQL Server, Power BI, Power Query and DAX.
 
-In a simulated retail model, a DAX measure dropped the store filter. I corrected the calculation and tested it against the network total. Store S001 showed **15** stockouts while the network stayed at **152**. The case study includes the SQL, report and validation steps.
+Open to Data Analyst and Reporting Analyst opportunities in **Lahore and Islamabad**.
 
-## About me
+**[Portfolio website](https://khurraminsights.github.io/Portfolio-/)** · [Résumé](https://khurraminsights.github.io/Portfolio-/KhurramResume.pdf) · [All projects](https://github.com/khurraminsights/Portfolio-) · [LinkedIn](https://www.linkedin.com/in/khurram-naveed-0083851aa/)
 
-I build practical data analytics projects covering sales, inventory, customer behavior and operational reporting. My work focuses on using **Excel, SQL Server and Power BI** to prepare data, model relationships, track key metrics and communicate findings clearly.
+## Featured case studies
 
-- **Focus:** Business intelligence, SQL analysis, data modeling and interactive dashboards.
-- **Domains:** Telecom, retail, e-commerce and operations.
-- **Approach:** Data quality checks → SQL analysis → DAX measures → visual reporting.
+### [Charcoal | Inventory & supplier analytics](https://github.com/khurraminsights/charcoal-retail-sales-inventory-analytics)
+
+[![Charcoal dashboard screenshot](https://raw.githubusercontent.com/khurraminsights/Portfolio-/main/charcoal-report-preview.webp)](https://github.com/khurraminsights/charcoal-retail-sales-inventory-analytics)
+
+**Why did one store show 152 stockouts?** A DAX measure removed the location filter. I corrected the calculation and tested it: the simulated network reported 152 stockout product-location combinations, while store S001 reported 15. The project includes SQL, a Power BI report and documented validation steps.
+
+### [itel Pakistan | Sales & operations analytics](https://github.com/khurraminsights/itel-Pakistan-Analytics)
+
+Follow 12,000 synthetic sales records through nine staging tables and five Power BI report pages. The repository includes CSVs, staging/validation SQL, DAX definitions and the editable report; review region-month target grain alongside sales, returns and inventory.
+
+### [Tobacco | Production & sales analytics](https://github.com/khurraminsights/Tobacco-Enterprise-Analytics-Production-Sales-Efficiency)
+
+Reconciled PKR 15,316,700 gross sales across 150 supplied CSV rows. The case study separates sales transactions, production batches and monthly targets and explains why batch rejection rates must be weighted by production quantity.
+
+### [Call Centre | Excel service reporting](https://github.com/khurraminsights/Call-Centre-Data-Analysis-Dashboard-)
+
+Reviewed 1,000 distinct example calls in 2023 and reconciled the recorded purchase amount. Demonstrates why an exact satisfaction score differs from rounded report categories.
+
+> These are independent portfolio projects, not engagements with the named companies. Simulated data and evidence limitations are documented in the repositories.
 
 ## Tools & technologies
 
@@ -36,30 +52,15 @@ I build practical data analytics projects covering sales, inventory, customer be
 
 </div>
 
-## Selected analytics projects
-
-| Project | What it demonstrates | Stack |
-|---|---|---|
-| [itel Pakistan — Sales & Operations Analytics](https://github.com/khurraminsights/itel-Pakistan-Analytics) | End-to-end synthetic smartphone distribution analysis, relational data model and reporting | Excel · SQL Server · Power BI |
-| [Ferozsons — ERP Operations Analytics](https://github.com/khurraminsights/Ferozsons-Pharmaceuticals-ERP-Operations-Analytics-SQL-Optimization-Project) | Database design, inventory workflows and operational analysis | SQL Server · T-SQL |
-| [Jazz Telecom — Customer & Revenue Analysis](https://github.com/khurraminsights/Jazz-Telecom-SQL-Project-) | Simulated telecom revenue, churn signals and customer analysis | SQL |
-| [Foodpanda Pakistan — Operations Analysis](https://github.com/khurraminsights/Foodpanda-Pakistan-SQL-Data-Analysis-Project) | Delivery performance, revenue trends and customer behavior | SQL Server |
-
-> **Portfolio context:** Brand-themed case studies may use simulated or synthetic data. They are independent learning projects, not claims of employment or endorsement by the named companies.
-
-## GitHub activity
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=khurraminsights&show_icons=true&hide_border=true&bg_color=0B1020&title_color=00B8D9&text_color=E6EDF3&icon_color=00B8D9" alt="GitHub profile statistics" height="165" />
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=khurraminsights&hide_border=true&background=0B1020&ring=00B8D9&fire=00B8D9&currStreakLabel=00B8D9&sideLabels=E6EDF3&dates=A9B9C9&sideNums=FFFFFF&currStreakNum=FFFFFF" alt="GitHub contribution streak" height="165" />
-
-</div>
-
 ## Explore more
 
-See [all repositories](https://github.com/khurraminsights?tab=repositories) or visit my [project portfolio](https://github.com/khurraminsights/Portfolio-).
+| Project | Skills demonstrated |
+|---|---|
+| [NexaDistrib supply chain](https://github.com/khurraminsights/End-to-End-Data-Analytics-Case-Study-NexaDistrib-International) | Supplier reliability, stock and delivery analysis, SQL window functions |
+| [Ferozsons ERP analytics](https://github.com/khurraminsights/Ferozsons-Pharmaceuticals-ERP-Operations-Analytics-SQL-Optimization-Project) | Simulated operational database design and relational SQL |
+| [SoftTech CRM reporting](https://github.com/khurraminsights/CRM-Sales-Dashboard-for-SoftTech-in-Google-Sheet) | Spreadsheet dashboard and pipeline reporting |
+
+**[Technical skills and work samples](https://khurraminsights.github.io/Portfolio-/skills.html)** · [Certifications](https://khurraminsights.github.io/Portfolio-/certifications.html) · [Repository directory](https://github.com/khurraminsights/Portfolio-)
 
 <div align="center">
 <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=95&color=0:0B1020,50:123B65,100:00B8D9" width="100%" alt="Decorative footer" />
